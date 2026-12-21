@@ -1,0 +1,10 @@
+name: ara3371
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Measurement & Units Pattern Finder — spots the pattern in unit conversions from three values and predicts a later term (ARA 3371, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3371:
+    main: src/main.cr
